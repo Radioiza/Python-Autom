@@ -1,0 +1,19 @@
+# Credenciales — NUNCA versionar
+.env
+*_cookies.json
+
+# Cachés generadas en tiempo de ejecución
+mapeo_nombres_paises.json
+fechas_remotas_paises.json
+
+# Logs generados en tiempo de ejecución
+*.log
+plan_reconciliacion_paises.txt
+reporte_verificacion_paises.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
